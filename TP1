@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <title>emploi du temps S1 IAIL</title>
+ </head>
+<body>
+<h1><p style="color : rebeccapurple;">
+    <p style="text-align: center;">welcome to my wibe site</p> </p> </h1>
+<table border="1">
+<tr>
+    <td></td>
+    <td style="width:50px ;height: 50px;">9H A 10H30 </td>
+    <td style="width:50px ;height: 50px;">10H30 A 12H</td>
+    <td style="width:50px ;height: 50px;">12H15 A 13H45</td>
+    <td style="width:50px ;height: 50px;">13H45 A 15H15</td>
+    <td style="width:50px ;height: 50px;">15H30 A 17H</td>
+    <td style="width:50px ;height: 50px;">17H A 18H30</td>
+</tr>
+<tr>
+    <td>lundi</td>
+    <td  style="width: 150px ;height: 50px;">python 2     cours </td>
+    <td style="width: 150px ;height: 50px;">Algorithme et language de programation C2 cours</td>
+    <td></td>
+    <td> Algorithme et language de programation C2 
+         <p style="color :red;">Td/Tp Grp 1_salle P2</p></td>
+    <td style="width: 150px ;height: 50px;">Python 2 <p style="color:red;">Td/tp GRP 3</p></td>
+    <td style="width: 150px ;height: 50px;">Python 2 <p style="color:red;">Td/tp GRP 2</p></td>
+
+</tr>
+<tr>
+    <td>mardi</td>
+    <td style="width: 150px ;height: 50px;">Python 2 <p style="color:red;">td/tp GRP 1 salle P2</p></td>
+    <td style="width: 150px ;height: 50px;"></td>
+    <td style="width: 150px ;height: 50px;">Dijitale skils & Inteligence Artificiellecours</td>
+    <td style="width: 150px ;height: 50px;">Dijitale skils & Inteligence Artificiellecours</td>
+    <td style="width: 150px ;height: 50px;"></td>
+    <td style="width: 150px ;height: 50px;"></td>
+
+</tr>
+<tr>
+    <td style="width: 150px ;height: 50px;">mercredi</td>
+    <td style="width: 150px ;height: 50px;"></td>
+    <td style="width: 150px ;height: 50px;"></td>
+    <td style="width: 150px ;height: 50px;"></td>
+    <td style="width: 150px ;height: 50px;">Algorithme et langage de programation C2 
+        <p style="color:red;">td/tp Grp 2 salle P2</p></td>
+    <td style="width: 150px ;height: 50px;">Algèbre 2  TD</td>
+    <td style="width: 150px ;height: 50px;">Analyse 2  TD</td>    
+</tr>
+<tr>
+    <td>jeudi</td>
+    <td>Traitement du signale  cours </td>
+    <td>Traitement du signale TD </td>
+    <td style="width: 150px ;height: 65px;"></td>
+    <td style="width: 150px ;height: 65px;"></td>
+    <td style="width: 150px ;height: 65px;"></td>
+    <td style="width: 150px ;height: 65px;"></td>
+
+</tr>
+<tr>
+    <td>vendredi</td>
+    <td style="width: 150px ;height: 65px;">Algèbre 2 <br> cours</td>
+    <td style="width: 150px ;height: 65px;">Analyse 2 <br> cours</td>
+    <td style="width: 150px ;height: 65px;"></td>
+    <td style="width: 150px ;height: 65px;"></td>
+    <td style="width: 150px ;height: 65px;"></td>
+    <td style="width: 150px ;height: 65px;"></td>
+     
+</tr>
+<tr>
+    <td>samedi</td>
+    <td style="width: 150px ;height: 65px;"></td>
+    <td style="width: 150px ;height: 65px;"></td>
+    <td style="width: 150px ;height: 65px;"></td>
+    <td style="width: 150px ;height: 65px;">programation web1 <br> td/tp salle Grp 2 salle P2 </td>
+    <td style="width: 150px ;height: 65px;">Programation web 1 <br>cours </td>
+    <td style="width: 150px ;height: 65px;">programation web1 <br> td/tp salle Grp 1 salle P2 </td>
+
+</tr>
+
+</table>   
+</body>
+</html>
